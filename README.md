@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a junior Data Engineering student at ENSIAS, Morocco, passionate about building data-driven solutions. I'm currently working on several exciting projects, including a TikTok video search engine, an automated customs clearance pipeline, and a full data pipeline powering an e-commerce data warehouse.
+I'm a junior Data Engineering student at ENSIAS, Morocco and a Databricks certified Data Engineer Associate, passionate about building data-driven solutions. I'm currently working on several exciting projects, including a TikTok video search engine, an automated customs clearance pipeline, and a full data pipeline powering an e-commerce data warehouse.
 
 # 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/moubarak-benaqqa-609a71255) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:benaqqamoubarak2004@gmail.com) 
